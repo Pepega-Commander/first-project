@@ -57,6 +57,7 @@ footer {
 footer ul li img {
     list-style-type: none;
     display: flex;
+    margin-right: 25px;
 }
 
 footer img {
